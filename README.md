@@ -1,5 +1,4 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
 
 ## AIM: 
 
@@ -105,8 +104,12 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+<img width="1917" height="1077" alt="Screenshot 2026-11-26 190626" src="https://github.com/user-attachments/assets/ae7f1fed-871a-4782-9fb9-7f90f1e8ae24" />
+
 
 ## RESULT: 
+<img width="1917" height="1077" alt="Screenshot 2026-12-01 095400" src="https://github.com/user-attachments/assets/f9373ec7-43f9-4a2a-a41b-c9586916abab" />
+
 Thus, the 3D model is created from given isometric drawing.
 
 
